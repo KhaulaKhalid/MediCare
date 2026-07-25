@@ -7,7 +7,6 @@ import Register from './Pages/Register';
 import AuthContextWrapper from '../context/AuthContext'
 import PhysioDashboard from './Pages/PhysioDashboard';
 import ServicesPage from './Pages/ServicesPage';
-import BookAppointment from "./pages/BookAppointment";
 import About from "./Pages/About";
 import Contact from './Pages/Contact';
 
@@ -30,10 +29,6 @@ const App = () => {
      {
       path: '/contact',
       element: <Contact></Contact>
-     },
-     {
-      path: '/book-appointment',
-      element: <BookAppointment></BookAppointment>
      },
      {
       path: '/login',
