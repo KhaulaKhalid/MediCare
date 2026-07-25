@@ -1,0 +1,57 @@
+@reference "tailwindcss";
+
+.why-section {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 flex flex-col md:flex-row items-center gap-12;
+}
+
+.why-image {
+  @apply flex-1;
+}
+
+.why-image img {
+  @apply rounded-2xl w-full max-w-md mx-auto object-cover shadow-lg;
+}
+
+.why-content {
+  @apply flex-1;
+}
+
+.why-tag {
+  @apply inline-block bg-blue-50 text-blue-600 px-4 py-2 rounded-full text-sm font-medium mb-4;
+}
+
+.why-title {
+  @apply text-3xl sm:text-4xl font-bold text-gray-900 mb-4 leading-snug;
+}
+
+.why-highlight {
+  @apply text-blue-600;
+}
+
+.why-desc {
+  @apply text-gray-600 text-lg mb-6;
+}
+
+.features {
+  @apply grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8;
+}
+
+.feature {
+  @apply flex items-center gap-2 text-gray-700 font-medium;
+}
+
+.counter {
+  @apply flex gap-8 border-t border-gray-200 pt-6;
+}
+
+.counter-item {
+  @apply text-center;
+}
+
+.counter-number {
+  @apply text-2xl sm:text-3xl font-bold text-blue-600;
+}
+
+.counter-label {
+  @apply text-gray-600 text-sm;
+}

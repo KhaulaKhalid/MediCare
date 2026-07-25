@@ -1,0 +1,55 @@
+.hero-section {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 flex flex-col md:flex-row items-center gap-10;
+}
+
+.hero-left {
+  @apply flex-1 text-center md:text-left;
+}
+
+.hero-badge {
+  @apply inline-flex items-center gap-2 bg-blue-50 text-blue-600 px-4 py-2 rounded-full text-sm font-medium mb-4;
+}
+
+.hero-title {
+  @apply text-4xl sm:text-5xl font-bold text-gray-900 leading-tight mb-4;
+}
+
+.hero-highlight {
+  @apply text-blue-600;
+}
+
+.hero-text {
+  @apply text-gray-600 text-lg mb-8 max-w-xl mx-auto md:mx-0;
+}
+
+.hero-buttons {
+  @apply flex flex-col sm:flex-row gap-4 justify-center md:justify-start;
+}
+
+.btn-primary {
+  @apply bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors;
+}
+
+.btn-secondary {
+  @apply border border-gray-300 text-gray-700 px-6 py-3 rounded-lg font-medium hover:bg-gray-50 transition-colors;
+}
+
+.hero-right {
+  @apply flex-1 relative flex justify-center;
+}
+
+.hero-img {
+  @apply rounded-2xl w-full max-w-md object-cover shadow-lg;
+}
+
+.hero-card-top {
+  @apply absolute top-6 -left-4 sm:-left-8 bg-white shadow-lg rounded-xl px-4 py-3 flex items-center gap-2;
+}
+
+.hero-card-bottom {
+  @apply absolute bottom-6 -right-4 sm:-right-8 bg-white shadow-lg rounded-xl px-4 py-3 flex items-center gap-2;
+}
+
+.hero-card-text {
+  @apply font-medium text-gray-800 text-sm;
+}

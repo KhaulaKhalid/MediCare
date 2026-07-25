@@ -1,0 +1,12 @@
+.ant-slider-track {
+  background-color: #37AAB2 !important; /* Active track */
+}
+
+.ant-slider-handle::after {
+  border-color: #14b8a6 !important; /* Thumb border */
+  background-color: white !important; /* Thumb */
+}
+
+.ant-slider-rail {
+  background-color: #d1d5db !important; /* Inactive track */
+}

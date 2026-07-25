@@ -1,0 +1,35 @@
+.auth-wrapper {
+  @apply min-h-screen flex items-center justify-center bg-gray-50 px-4;
+}
+
+.auth-card {
+  @apply w-full max-w-md bg-white rounded-xl shadow-lg p-8;
+}
+
+.auth-title {
+  @apply text-3xl font-bold text-blue-600 text-center mb-6;
+}
+
+.auth-form {
+  @apply flex flex-col gap-4;
+}
+
+.auth-input {
+  @apply border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.auth-select {
+  @apply border border-gray-300 rounded-lg px-4 py-2 text-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.auth-btn {
+  @apply bg-blue-600 text-white py-2 rounded-lg font-medium hover:bg-blue-700 transition-colors;
+}
+
+.auth-footer {
+  @apply text-center mt-4 text-gray-600;
+}
+
+.auth-link {
+  @apply text-blue-600 font-medium hover:underline;
+}

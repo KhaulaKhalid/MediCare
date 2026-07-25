@@ -1,0 +1,39 @@
+.services {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16;
+}
+
+.services-heading {
+  @apply text-center max-w-2xl mx-auto mb-12;
+}
+
+.services-title {
+  @apply text-3xl sm:text-4xl font-bold text-gray-900 mb-3;
+}
+
+.services-subtitle {
+  @apply text-gray-600 text-lg;
+}
+
+.services-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8;
+}
+
+.service-card {
+  @apply bg-white border border-gray-100 rounded-xl shadow-sm p-6 text-center hover:shadow-lg transition-shadow;
+}
+
+.service-icon {
+  @apply text-4xl mb-4;
+}
+
+.service-title {
+  @apply text-xl font-semibold text-gray-900 mb-2;
+}
+
+.service-desc {
+  @apply text-gray-600 mb-4;
+}
+
+.service-btn {
+  @apply text-blue-600 font-medium hover:underline;
+}
