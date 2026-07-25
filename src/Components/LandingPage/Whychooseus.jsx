@@ -7,7 +7,7 @@ import {
   House,
 } from "lucide-react";
 
-import doctorImg from "../../assets/Whychooseus.jpg"; // Place image in src/assets/
+import doctorImg from "../../assets/whychooseus.jpg"; // Place image in src/assets/
 
 export default function WhyChooseUs() {
   const features = [

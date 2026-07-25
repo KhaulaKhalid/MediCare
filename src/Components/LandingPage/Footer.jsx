@@ -172,11 +172,7 @@ function Footer() {
               <Link to="/contact">Contact</Link>
             </li>
 
-            <li>
-              <Link to="/book-appointment">
-                Book Appointment
-              </Link>
-            </li>
+            
 
           </ul>
 
