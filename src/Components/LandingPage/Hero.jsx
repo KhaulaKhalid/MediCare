@@ -40,7 +40,7 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row gap-5 mt-8">
 
             <Link
-              to="/appointment"
+              to="/book-appointment"
               className="flex items-center justify-center gap-2 bg-[#37AAB2] hover:bg-cyan-600 px-8 py-4 rounded-full font-semibold transition"
             >
               <CalendarCheck size={22}/>
